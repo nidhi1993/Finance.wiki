@@ -1,5 +1,6 @@
 A car owner must have two things to drive legally, those are, a valid driving license and a car insurance policy. 
 There are two types of insurance policies. The one that is mandatory is third-party, and the other is called comprehensive or package policy. All the insurance companies offers both types of policy.  
+
 As per the Motor Vehicles Act, 1988, it is mandatory that every vehicle owner must have a third-party insurance. 
 However, a third-party policy covers only the loss or damage incurred to the third-party due to the insured vehicle. A third-party can be pedestrians, passengers of another vehicle, or any other vehicle or property. 
 Differences between third-party and comprehensive/package policy:
@@ -15,7 +16,7 @@ Clearly, if you wish to cover own damage to your vehicle and also third-party li
 Another important difference is regardless of the insurer the third-party liability cover premium will be same as it is based on engine cc and is fixed by IRDA. However, the premium for a comprehensive policy differs from insurer to insurer. That’s where you need to find the best cover quotes.
 So let’s see how to find the best car insurance quotes. 
 #1 – Check different plans online
-There are many general insurance companies that offer a car insurance policy.
+There are many [general insurance companies](https://www.coverfox.com/general-insurance/general-insurance-companies/) that offer a car insurance policy.
 The best way to get the best car insurance quotes is to go online and compare the quotes offered by different insurers. You may also compare online on the web aggregators website or the insurance brokers firm like Coverfox.com. 
 Additional paid features like add-on covers are optional. These add-on covers come at a price but are worth the money. Check and compare add-on covers provided by different insurers. Buy only those which are necessary. Unnecessary add-on covers will just add to the premiums you pay.
 #2 – Opt for a voluntary deductible
