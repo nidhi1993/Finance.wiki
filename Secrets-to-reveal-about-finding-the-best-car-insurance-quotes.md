@@ -1,4 +1,3 @@
-Welcome to the Finance wiki!
 A car owner must have two things to drive legally, those are, a valid driving license and a car insurance policy. 
 There are two types of insurance policies. The one that is mandatory is third-party, and the other is called comprehensive or package policy. All the insurance companies offers both types of policy.  
 As per the Motor Vehicles Act, 1988, it is mandatory that every vehicle owner must have a third-party insurance. 
