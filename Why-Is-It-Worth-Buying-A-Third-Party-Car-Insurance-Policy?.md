@@ -34,6 +34,6 @@ Why should you buy a third party policy?
 
 Here we come to the earlier asked question – Is a third party policy worth buying? If you are looking for a low premium, a [third party car insurance policy](https://www.coverfox.com/car-insurance/third-party-car-insurance/) is the best. It takes care of your legal requirements too. If your car’s own damages are not very relevant, this policy makes sense. For instance, if you do not use your car on a regular basis or if the car is very old, a comprehensive policy proves to be unnecessarily expensive. A third party policy is sufficient and ideal in these cases.
 
-The final verdict
+# The final verdict
 
 The worth of a third party policy ultimately boils down to your requirements. If you don’t fear about the damages to your car, go for a third party policy. If you want lower premiums, third party plans are the cheapest. So, assess your requirement and then buy the policy.
