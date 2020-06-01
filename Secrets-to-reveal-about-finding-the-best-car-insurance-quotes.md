@@ -47,10 +47,7 @@ If your insurance policy has expired, you may have to pay the penalty. In additi
 These are the secrets to get the best car insurance quotes. Besides saving money on the premiums, these secrets also give you the best car insurance policy for your car. Keep these points when next time you plan to buy a policy. 
 This simple, quick guide shall help you to get the best car insurance quote. 
 
-**Recommended Read:**
-[Why to renew car insurance online](https://www.meetup.com/Identity-Theft-Legal-Issues-Meetup/messages/boards/thread/51000738/0/#130632825)
 
-[Everything You Need to Know About Zero Depreciation Car Insurance In India](http://www.gannanvhy.com/2017/07/everything-you-need-to-know-about-zero.html)
 
 
 
